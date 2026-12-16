@@ -8,6 +8,7 @@ Default [community health files] for all repositories in this organisation.
 * [FUNDING](FUNDING.yml)
 * [SECURITY](SECURITY.md)
 * [Issue template(s)](.github/ISSUE_TEMPLATE) _*_
+* [Pull request template](.github/PULL_REQUEST_TEMPLATE.md) _*_
 
 Individual repositories can overrule the default files by committing their own version of one or more of these files to the repository in question.<br/>
 _Keep in mind that doing so is discouraged in this organisation. An exception is made for the files marked with an **\*** if an individual repo needs to provide more guidance to contributors._
