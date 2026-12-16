@@ -1,3 +1,17 @@
-# Community Health
+# PHPCompatibility Community Health
 
-Default community health files for all repositories in this organisation.
+## Community Health
+
+Default [community health files] for all repositories in this organisation.
+
+* [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md)
+* [FUNDING](FUNDING.yml)
+* [SECURITY](SECURITY.md)
+
+Individual repositories can overrule the default files by committing their own version of one or more of these files to the repository in question.<br/>
+_Keep in mind that doing so is discouraged in this organisation._
+
+Additional community health files may be added over time and/or when GitHub adds support for them.
+
+
+[community health files]:  https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file
